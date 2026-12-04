@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "PresetsBattlefield62026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "mark": "page-b3hp-a15993"
+}
