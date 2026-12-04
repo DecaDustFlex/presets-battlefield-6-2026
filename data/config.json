@@ -1,0 +1,15 @@
+{
+  "build": "b3hp-a15993",
+  "stack": [
+    "php",
+    "ruby",
+    "csharp"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 632,
+  "mark": "page-b3hp-a15993"
+}
